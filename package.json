@@ -1,0 +1,30 @@
+{
+  "name": "duolingo-clone",
+  "version": "1.0.0",
+  "description": "A Duolingo clone for language learning with gamification",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "cd backend && npm test && cd ../frontend && npm test",
+    "seed": "cd backend && npm run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "duolingo",
+    "language",
+    "learning",
+    "education",
+    "gamification"
+  ],
+  "author": "",
+  "license": "MIT"
+}
